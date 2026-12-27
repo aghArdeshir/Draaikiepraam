@@ -1,0 +1,6 @@
+{
+  "name": "Draaikiepraam 3D Guide",
+  "description": "An interactive 3D tutorial exploring the Dutch tilt-and-turn window mechanism, disassembly, maintenance, and troubleshooting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
